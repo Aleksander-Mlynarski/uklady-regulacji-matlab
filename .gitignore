@@ -1,0 +1,21 @@
+# MATLAB / Simulink build artifacts
+slprj/
+*.slxc
+*.autosave
+*.asv
+
+# MATLAB version backups
+*.r20*
+*.mdl.r*
+
+# Archives (source is in repo)
+*.zip
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Scratch files
+untitled*.mlx
+untitled*.m
+untitled*.pdf
